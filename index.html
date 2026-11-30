@@ -307,6 +307,7 @@ section{position:relative;padding-block:clamp(64px,9vw,110px)}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 .mpuy{display:block;text-align:center;margin-top:10px;font-weight:800;font-size:14px;color:inherit;text-decoration:underline}
 @media(max-width:600px){.hero-grid{display:flex;flex-direction:column;gap:14px;margin-top:12px}.hero-copy{display:contents}.hero-copy .kick{order:1}.hero-copy h1{order:2}.thoughts{order:3;min-height:280px}.thoughts .mock{width:min(330px,80%)}.hero-copy .btn{order:4}.hero-copy .under{order:5;justify-content:center!important}.hero-copy .lead{order:6}.hero-copy .checks{order:7}}
+.pz{display:flex;flex-direction:column;align-items:center;gap:2px;position:relative}.pz s{color:var(--soft);opacity:.75;font-size:16px}.pz b{font-family:var(--disp);font-size:clamp(30px,7vw,40px);font-weight:800;line-height:1.1;color:#fff}.pz i{font-style:normal;font-weight:800;font-size:14px;color:var(--gold)}
 </style>
 <script>(function(){const pixelIds = ["632414495357979"];
 
@@ -655,7 +656,8 @@ const clarityTags = null;
     <div class="total rv">
       <span class="bfl">OFERTA ESPECIAL</span>
       <span class="now">−65 %</span>
-      <span class="cmp">Todo esto con el 65 % de descuento. El precio final lo ves en tu moneda al pagar, con tarjeta, PayPal o medios locales. Pago único, para siempre.</span>
+      <span class="pz" data-pz hidden><s data-was></s><b data-pnow></b><i>pago único, sin mensualidades</i></span>
+      <span class="cmp">Todo esto con el 65 % de descuento. <span data-pznote>El precio final lo ves en tu moneda al pagar,</span> con tarjeta, PayPal o medios locales. Pago único, para siempre.</span>
       <div class="cd2" data-cd><div><b data-d>0</b><small>días</small></div><div><b data-h>00</b><small>horas</small></div><div><b data-m>00</b><small>min</small></div><div><b data-s>00</b><small>seg</small></div></div>
       <a class="btn" href="https://journal-de-escritura-terapeutica-y-creativa.impultienda.ar/o/journal" data-buy="cta">Sí, quiero mi journal ✦<small>Empiezo esta noche</small></a>
       <span class="pay">🔒 Pago seguro · llega a tu mail al instante</span>
@@ -906,6 +908,35 @@ document.documentElement.classList.add('js');
       a.insertAdjacentElement("afterend",box);
     }
   });
+})();
+</script>
+<script>
+/* Precio de la oferta en la moneda de cada una (aprox.). Base: Hotmart 19 USD (AR/UY/MX/PA), Impultienda 17,46 USD (resto). */
+(function(){
+  var box=document.querySelector("[data-pz]"); if(!box) return;
+  var tz=""; try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+  var CUR=[[/^America\/(Argentina\/|Buenos_Aires|Cordoba|Mendoza)/,"ARS","AR"],[/^America\/Montevideo$/,"UYU","UY"],[/^America\/Panama$/,"USD","PA"],
+    [/^America\/(Mexico_City|Cancun|Merida|Monterrey|Matamoros|Chihuahua|Ciudad_Juarez|Ojinaga|Mazatlan|Bahia_Banderas|Hermosillo|Tijuana)$/,"MXN","MX"],
+    [/^(Europe\/(Madrid)|Atlantic\/Canary|Africa\/Ceuta)$/,"EUR","ES"],[/^America\/(Santiago|Punta_Arenas)$/,"CLP","CL"],[/^America\/Bogota$/,"COP","CO"],
+    [/^America\/Lima$/,"PEN","PE"],[/^America\/(Guatemala)$/,"GTQ","GT"],[/^America\/Costa_Rica$/,"CRC","CR"],[/^America\/Santo_Domingo$/,"DOP","DO"],
+    [/^America\/Asuncion$/,"PYG","PY"],[/^America\/La_Paz$/,"BOB","BO"],[/^America\/(Guayaquil|El_Salvador|New_York|Chicago|Denver|Los_Angeles|Phoenix|Puerto_Rico)$/,"USD",""],
+    [/^Europe\//,"EUR",""]];
+  var cur="USD",cc=""; for(var i=0;i<CUR.length;i++){if(CUR[i][0].test(tz)){cur=CUR[i][1];cc=CUR[i][2];break;}}
+  var hot=["AR","UY","MX","PA"].indexOf(cc)>-1, usd=hot?19:17.46;
+  /* respaldo si no carga el cambio del día (30/11/2026) */
+  var FB={USD:1,ARS:1760,UYU:38.5,MXN:21.6,EUR:0.95,CLP:950,COP:4000,PEN:3.75,GTQ:7.7,CRC:510,DOP:61,PYG:7900,BOB:6.9};
+  function show(rate){
+    var n=usd*rate, was=n/0.35, dec=(cur==="USD"||cur==="EUR"||cur==="PEN"||cur==="BOB"||cur==="GTQ")?2:0;
+    function f(v){var loc=(cur==="MXN"||cur==="USD"||cur==="GTQ"||cur==="DOP"||cur==="PEN")?"es-MX":"es-AR";var x;try{x=new Intl.NumberFormat(loc,{minimumFractionDigits:dec,maximumFractionDigits:dec}).format(v);}catch(e){x=String(Math.round(v));}return cur==="EUR"?x+" €":(cur==="USD"?"US$ "+x:"$ "+x+" "+cur);}
+    box.querySelector("[data-was]").textContent="Antes "+(cur==="USD"?"":"≈ ")+f(was);
+    box.querySelector("[data-pnow]").textContent="Hoy "+(cur==="USD"?"":"≈ ")+f(n);
+    var note=document.querySelector("[data-pznote]"); if(note&&cur!=="USD") note.textContent="El monto exacto en tu moneda lo ves al pagar (cambia un poco con el cambio del día),";
+    box.hidden=false;
+  }
+  /* Hotmart cobra con su propio cambio (visto en ventas reales del 25–30/11): se usa ese, no el del mercado */
+  if(cur==="USD"||hot){show(cur==="USD"?1:(FB[cur]||1));return;}
+  var done=false; setTimeout(function(){if(!done){done=true;show(FB[cur]||1);}},2500);
+  try{fetch("https://open.er-api.com/v6/latest/USD").then(function(r){return r.json()}).then(function(d){if(done)return;var r=d&&d.rates&&d.rates[cur];done=true;show(r||FB[cur]||1);}).catch(function(){if(!done){done=true;show(FB[cur]||1);}});}catch(e){if(!done){done=true;show(FB[cur]||1);}}
 })();
 </script>
 </body>
