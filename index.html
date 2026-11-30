@@ -306,6 +306,7 @@ section{position:relative;padding-block:clamp(64px,9vw,110px)}
 .js .rv.pre{opacity:0;transform:translateY(26px)}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 .mpuy{display:block;text-align:center;margin-top:10px;font-weight:800;font-size:14px;color:inherit;text-decoration:underline}
+@media(max-width:600px){.hero-grid{display:flex;flex-direction:column;gap:14px;margin-top:12px}.hero-copy{display:contents}.hero-copy .kick{order:1}.hero-copy h1{order:2}.thoughts{order:3;min-height:280px}.thoughts .mock{width:min(330px,80%)}.hero-copy .btn{order:4}.hero-copy .under{order:5;justify-content:center!important}.hero-copy .lead{order:6}.hero-copy .checks{order:7}}
 </style>
 <script>(function(){const pixelIds = ["632414495357979"];
 
@@ -361,7 +362,7 @@ const clarityTags = null;
       <div class="hero-copy">
         <span class="kick">✦ Journal imprimible + app · para la ansiedad y para conocerte</span>
         <h1>Tu cabeza no para. Tu cuerpo no afloja. <em>Bajá las revoluciones.</em></h1>
-        <p class="lead">Cuando estás a mil, tu sistema nervioso quedó en modo alerta. En 5 a 10 minutos por día escribís lo que te da vueltas y hacés una práctica corta para que el cuerpo baje. Con la consigna exacta de qué escribir, desde el primer día. Y de paso, te vas conociendo: más de 500 consignas de autoconocimiento para imprimir o usar en el celular.</p>
+        <p class="lead">En 5 a 10 minutos por día escribís lo que te da vueltas y hacés una práctica corta para que el cuerpo baje. Con la consigna exacta, desde el primer día.</p>
         <div class="checks"><span>Sin hoja en blanco</span><span>Sin meditar horas</span><span>Más de 500 páginas para imprimir</span><span>También en el celular</span><span>Acceso inmediato</span></div>
         <a class="btn" href="#oferta">Quiero bajar las revoluciones ✦</a>
         <div class="under" style="justify-content:flex-start"><span>🔒 Pago único y seguro</span><span>⚡ Llega a tu mail al instante</span></div>
@@ -893,7 +894,7 @@ document.documentElement.classList.add('js');
   }
   var CC=country(), isHot=HOTMART_CC.indexOf(CC)>-1, isUY=CC==="UY";
   var KEYS=["utm_source","utm_medium","utm_campaign","utm_content","utm_term","xcod","sck","fbclid"];
-  function withUtm(u){try{var s=new URLSearchParams(location.search),t=new URL(u);KEYS.forEach(function(k){var v=s.get(k);if(v)t.searchParams.set(k,v)});return t.toString();}catch(e){return u}}
+  function withUtm(u){try{var s=new URLSearchParams(location.search),t=new URL(u);KEYS.forEach(function(k){var v=s.get(k);if(v)t.searchParams.set(k,v)});if(t.hostname==="pay.hotmart.com"){var c=s.get("utm_campaign"),a=s.get("utm_id");if(c&&!t.searchParams.get("src"))t.searchParams.set("src",c.slice(0,60));if(a&&!s.get("sck"))t.searchParams.set("sck","ad_"+a);}return t.toString();}catch(e){return u}}
   var lastIC=0;
   function ic(loc){var n=Date.now();if(n-lastIC<800)return;lastIC=n;try{if(typeof window.metaTrackInitiateCheckout==="function")window.metaTrackInitiateCheckout({content_name:loc});}catch(e){}}
   var buy=isHot?HOTMART:IMPUL;
