@@ -1,13 +1,39 @@
 <!doctype html>
 <html lang="es">
 <head>
-<meta charset="utf-8">
+<meta charset="utf-8"><meta name="theme-color" content="#ffffff">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Bajá las revoluciones · Journal para la ansiedad y la mente que no para</title>
-<meta name="description" content="Journal guiado + app con respiraciones, sonidos y plan de 21 noches para bajar las revoluciones cuando estás a mil. Hoy con −65 %.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,800;1,9..144,400;1,9..144,600&family=Nunito+Sans:wght@400;600;700;800;900&display=swap">
+<title>Bajá las revoluciones · Journal de Escritura Terapéutica y Creativa</title>
+<meta name="description" content="Journal guiado + app con respiraciones, sonidos y plan de 21 noches para bajar las revoluciones cuando estás a mil.">
+
+<link rel="preload" href="img/letra2.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="img/letra3.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="img/t-01.webp" as="image" fetchpriority="high">
 <style>
+@font-face {
+  font-family: 'Fraunces';
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap;
+  src: url(img/letra1.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 600 800;
+  font-display: swap;
+  src: url(img/letra2.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 400 900;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(img/letra3.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 /* Concepto: la página empieza de noche (pensamientos flotando) y se va calmando al bajar, hasta el amanecer del cierre. */
 :root{
   --night:#100820; --plum:#24123f; --violet:#6d3fb8; --rose:#ff7fae; --peach:#ffb59a; --gold:#f5c76b; --mint:#8fe3c0;
@@ -308,6 +334,155 @@ section{position:relative;padding-block:clamp(64px,9vw,110px)}
 .mpuy{display:block;text-align:center;margin-top:10px;font-weight:800;font-size:14px;color:inherit;text-decoration:underline}
 @media(max-width:600px){.hero-grid{display:flex;flex-direction:column;gap:14px;margin-top:12px}.hero-copy{display:contents}.hero-copy .kick{order:1}.hero-copy h1{order:2}.thoughts{order:3;min-height:280px}.thoughts .mock{width:min(330px,80%)}.hero-copy .btn{order:4}.hero-copy .under{order:5;justify-content:center!important}.hero-copy .lead{order:6}.hero-copy .checks{order:7}}
 .pz{display:flex;flex-direction:column;align-items:center;gap:2px;position:relative}.pz s{color:var(--soft);opacity:.75;font-size:16px}.pz b{font-family:var(--disp);font-size:clamp(30px,7vw,40px);font-weight:800;line-height:1.1;color:#fff}.pz i{font-style:normal;font-weight:800;font-size:14px;color:var(--gold)}
+
+/* ---------- mejoras 19/12/2026: mismos colores de siempre, sin verdes ---------- */
+:root{--mint:#d3bbff}
+html{scroll-padding-top:20px}
+.pedal.fre{background:linear-gradient(160deg,rgba(211,187,255,.2),rgba(211,187,255,.03))}
+.pedal.fre .meter i{background:linear-gradient(90deg,#a98be8,#e6d9ff)}
+.nsfig.modo-calma .halo-c{stop-color:#b794ff}.nsfig.modo-calma .spine,.nsfig.modo-calma .nv.vago path{stroke:#d3bbff}
+.nsfig.modo-calma .org{fill:rgba(211,187,255,.18);stroke:#d3bbff}.nsfig.modo-calma .heart{fill:#d3bbff}
+.item .val.inc{color:#8a3f8f}.social a.wa{background:#fff;border-color:#efdfe6}
+.son{font-size:15.5px;color:var(--soft)}.son b{color:var(--ink)}
+.pila{position:relative;z-index:3;width:min(440px,100%);height:440px;margin:0 auto;animation:float 7s ease-in-out infinite}
+.pila>*{position:absolute;border-radius:9px;box-shadow:0 22px 50px rgba(0,0,0,.5);background:#fff}
+.pila .p1{width:33%;left:17%;top:7%;transform:rotate(-9deg)}
+.pila .p2{width:37%;left:2%;top:24%;transform:rotate(-13deg)}
+.pila .p3{width:37%;right:6%;top:13%;transform:rotate(10deg)}
+.pila .p4{width:45%;left:24%;top:15%;transform:rotate(-2deg)}
+.pila .p5{width:27%;right:1%;top:36%;transform:rotate(8deg);padding:4px;border-radius:20px;background:#0b0617;box-shadow:0 22px 50px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.25),0 0 50px rgba(255,127,174,.45)}
+.p5 img{border-radius:16px;width:100%}
+.msjs{background:radial-gradient(90% 70% at 50% 0%,#3a1a63,var(--night) 75%)}
+.elegi{background:linear-gradient(180deg,var(--night),#24123f 50%,var(--night))}
+.dentro{background:radial-gradient(80% 60% at 50% 45%,#4a2170,#1a0c33 75%)}
+.fila{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x proximity;padding:14px 18px 22px;margin:26px -18px 0;scrollbar-color:var(--rose) transparent;scrollbar-width:thin}
+.fila:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+.fila>*{flex:none;scroll-snap-align:center}
+.msj img{height:270px;width:auto;border-radius:20px;border:1px solid var(--line);box-shadow:0 16px 40px rgba(0,0,0,.4)}
+.desl{text-align:center;color:var(--muted);font-size:14px}
+.hjs figure{margin:0;width:260px}.hjs figure:nth-child(even){margin-top:26px}
+.hjs img{width:100%;height:auto;border-radius:12px;box-shadow:0 18px 44px rgba(0,0,0,.5);transition:transform .35s}
+.hjs figure:hover img{transform:translateY(-8px) rotate(-1deg)}
+.hjs figcaption{font-family:var(--disp);font-weight:600;font-size:17px;line-height:1.25;text-align:center;margin-top:14px}
+.dentro .center .btn{margin-top:18px}
+.eleg{display:grid;grid-template-columns:1fr 350px;gap:40px;align-items:center;margin-top:34px}
+.chs{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.chs button{font:800 17px/1.25 var(--body);text-align:left;color:var(--ink);min-height:84px;padding:18px;border-radius:20px;border:1px solid var(--line);background:linear-gradient(160deg,rgba(255,255,255,.1),rgba(255,255,255,.03));cursor:pointer;transition:transform .2s}
+.chs button:hover{transform:translateY(-3px);border-color:rgba(255,127,174,.6)}
+.chs button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.chs button[aria-pressed=true]{background:var(--grad);color:#2a0b1e;border-color:transparent;box-shadow:0 12px 34px rgba(255,127,174,.35)}
+.hoja{border-radius:26px;padding:18px;background:rgba(255,255,255,.08);border:1px solid var(--line);box-shadow:0 0 90px rgba(255,127,174,.22)}
+.hoja img{width:100%;height:auto;border-radius:12px}
+.hoja img.ent{animation:ent .5s cubic-bezier(.2,.8,.3,1)}@keyframes ent{from{opacity:0;transform:translateY(18px) rotate(-2deg)}}
+.hoja p{font-family:var(--disp);font-style:italic;font-size:18px;text-align:center;margin:14px 4px 2px}
+.pain .mini-h{width:100%;height:190px;object-fit:cover;object-position:top;border-radius:14px;background:#fff}
+.item{grid-template-columns:86px minmax(0,1fr) auto}.item .tp,.item .ph{width:86px;height:108px;border-radius:10px;font-size:38px}
+.item .tp{object-fit:cover;object-position:top;box-shadow:0 8px 18px rgba(43,22,54,.2)}
+.item b{font-size:17.5px}.item .obj{font-size:14.5px}
+.total{padding:40px 24px}.total .tt{font-size:clamp(24px,4vw,32px);position:relative}.pz b{font-size:clamp(40px,9vw,58px)!important;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent!important}
+.stick .info small{font-size:12.5px}.stick .info b{font-size:19px}
+section{padding-block:clamp(50px,6.5vw,84px)}
+.center .kick{align-self:center}
+.thoughts{width:100%}.pophint{top:-34px}
+.fila,.pains,.feat,.steps{overflow-y:hidden}
+.dawn em,.dawn2 em,.final em{background:linear-gradient(100deg,#d63d79,#b5532f);-webkit-background-clip:text;background-clip:text}
+.final .kick{color:#b5532f}
+.dawn2:has(.fit){padding-top:10px}
+@media(max-width:600px){.thoughts{margin-top:38px}}
+@media(min-width:860px){.pains,.tried,.feat{grid-template-columns:repeat(3,1fr)}.app-grid{grid-template-columns:1fr}.appshot img{max-width:760px}}
+.social a div,.social a b{text-align:left}
+@media(max-width:700px){
+.pains,.feat,.steps{display:flex;overflow-x:auto;scroll-snap-type:x proximity;margin-inline:-18px;padding:4px 18px 16px;scrollbar-color:var(--rose) transparent;scrollbar-width:thin}
+.pains>*,.feat>*,.steps>*{flex:0 0 76%;scroll-snap-align:center}
+.tried{grid-template-columns:1fr 1fr}.tried div{padding:13px 14px}
+.item .val.inc{display:none}.item .obj{font-size:14px}
+.ns-grid{gap:12px}.pedal{padding:20px}}
+@media(max-width:820px){.eleg{grid-template-columns:minmax(0,1fr);gap:22px}.hoja{max-width:320px;margin:0 auto}.chs button{font-size:16px;min-height:70px;padding:14px}.msj img{height:220px}.hjs figure{width:220px}}
+@media(max-width:600px){.thoughts{min-height:370px!important}.pila{height:350px;width:min(350px,100%)}.hero-copy .son{order:5;text-align:center}.hero-copy .under{order:6}.hero-copy .lead{order:7}.hero-copy .checks{order:8}}
+@media(max-width:520px){.item{grid-template-columns:72px minmax(0,1fr)}.item .tp,.item .ph{width:72px;height:92px}}
+
+/* ---------- Navidad 22/12/2026 ---------- */
+[hidden]{display:none!important}
+:root{--night:#150a2b;--plum:#2f1656}
+.cinta{display:block;position:relative;z-index:6;background:var(--grad);color:#2a0b1e;text-align:center;text-decoration:none;font-size:15px;line-height:1.35;padding:10px 16px}.cinta b{font-weight:900}
+.hero{position:relative;background:radial-gradient(70% 34% at 82% 52%,rgba(255,127,174,.3),transparent 70%),radial-gradient(120% 70% at 50% 0%,#5a2a99 0%,#2d1458 42%,var(--night) 82%);padding-top:58px}
+.luces{position:absolute;inset:0 0 auto;height:46px;z-index:2;pointer-events:none}.luces svg{width:100%;height:46px;display:block}
+.luces i{position:absolute;width:9px;height:13px;margin-left:-4px;border-radius:50% 50% 55% 55%;background:var(--c);box-shadow:0 0 14px 3px var(--c);animation:luz 4.5s ease-in-out var(--r) infinite alternate}@keyframes luz{from{opacity:.45}to{opacity:1}}
+.clock i{background:var(--gold);box-shadow:0 0 12px var(--gold);animation:luz 4s ease-in-out infinite alternate}
+.total .btn{flex-direction:column;gap:2px}.total .btn small{font-size:14px}
+.btn{box-shadow:0 14px 40px rgba(255,127,174,.42)}
+.elegi{background:radial-gradient(80% 60% at 50% 40%,#46207c,var(--night) 85%)}
+.app{background:radial-gradient(90% 55% at 50% 38%,#6a2f9e,#2a1250 60%,var(--night) 100%)}
+.rec{display:grid;gap:26px;margin-top:28px;justify-items:center}.rec>*{min-width:0;width:100%}
+.recv{display:flex;flex-direction:column;align-items:center;gap:18px}
+.sw{display:flex;padding:5px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid var(--line)}.sw button{font:800 15px var(--body);color:var(--ink);background:none;border:0;border-radius:999px;min-height:44px;padding:0 20px;cursor:pointer}.sw [aria-pressed=true]{background:#fff;color:#2b1636}
+.disp{position:relative;background:#0b0617;box-shadow:0 30px 80px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.28),0 0 110px rgba(255,127,174,.4);overflow:hidden}
+.disp.celu{width:min(272px,72vw);aspect-ratio:584/1218;border:8px solid #0b0617;border-radius:40px}.disp.compu{width:min(640px,100%);aspect-ratio:3/2;border:8px solid #0b0617;border-radius:18px}
+.disp video{display:block;width:100%;height:100%;object-fit:cover;border-radius:inherit}
+#vplay{position:absolute;inset:0;border:0;background:none;cursor:pointer}#vplay.p::after{content:"▶";position:absolute;left:50%;top:50%;translate:-50% -50%;width:66px;height:66px;line-height:66px;border-radius:50%;background:rgba(255,255,255,.94);color:#6d3fb8;font-size:24px}
+#vplay:focus-visible,.sw button:focus-visible,#rch button:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}
+#rtxt{font-family:var(--disp);font-size:20px;line-height:1.35;text-align:center;min-height:2.7em;margin:0 0 14px}
+#rch{display:grid;grid-template-columns:1fr 1fr;gap:10px}#rch button{font:800 15px/1.3 var(--body);color:var(--ink);text-align:left;min-height:54px;padding:12px 14px;border-radius:16px;border:1px solid var(--line);background:rgba(255,255,255,.08);cursor:pointer;transition:background .4s,color .4s}#rch small{display:none}#rch [aria-pressed=true]{background:#fff;color:#2b1636}
+.todo{background:linear-gradient(180deg,var(--night),#3a1a63)}
+.caja{position:relative;border-radius:30px;padding:64px 18px 30px;background:linear-gradient(160deg,#7a3bb0,#431f78 60%,#31145c);border:1px solid rgba(245,199,107,.55);box-shadow:0 0 90px rgba(255,127,174,.25);display:flex;flex-direction:column;align-items:center}
+.caja::before{content:"";position:absolute;left:0;right:0;top:26px;height:14px;background:linear-gradient(90deg,#d99a3a,var(--gold) 50%,#d99a3a)}
+.mono{position:absolute;top:-8px;left:50%;width:112px;height:66px;margin-left:-56px;background:radial-gradient(ellipse 25px 17px at 27px 26px,transparent 55%,var(--gold) 57% 98%,transparent),radial-gradient(ellipse 25px 17px at 85px 26px,transparent 55%,var(--gold) 57% 98%,transparent),radial-gradient(circle 11px at 56px 34px,#ffe2a0 96%,transparent)}
+.taps{list-style:none;margin:26px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 12px;width:100%}.taps li{text-align:center;font-weight:800;font-size:13.5px;line-height:1.3}.taps img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top;border-radius:10px;background:#fff;box-shadow:0 12px 28px rgba(0,0,0,.38);margin-bottom:9px}
+.mas{list-style:none;margin:24px 0 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:9px}.mas li{font-weight:800;font-size:14.5px;padding:9px 14px;border-radius:999px;background:rgba(255,255,255,.14)}
+.pzc{margin:26px 0 16px;text-align:center}.pzc b{display:block;font-family:var(--disp);font-size:clamp(38px,11vw,58px);line-height:1.1;color:#ffe2a0}.pzc small{font-size:15px;color:var(--soft)}.caja .btn{margin-top:8px}
+.cartel{position:fixed;left:12px;bottom:calc(88px + env(safe-area-inset-bottom));z-index:79;display:flex;align-items:center;gap:11px;max-width:min(330px,calc(100vw - 24px));padding:9px 15px 9px 9px;border-radius:16px;background:#fff;color:#2b1636;box-shadow:0 14px 36px rgba(0,0,0,.35);opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s;pointer-events:none}.cartel.ve{opacity:1;transform:none}
+.cartel img{width:38px;height:50px;object-fit:cover;border-radius:7px}.cartel b{display:block;font-size:14.5px;line-height:1.3}.cartel span{font-size:13px;color:#6e5a78}
+@media(min-width:900px){.rec{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center;gap:50px}#rtxt{text-align:left;font-size:24px}.caja{padding:76px 50px 42px}.taps{grid-template-columns:repeat(5,minmax(0,1fr));gap:24px 20px}.taps li{font-size:14.5px}}
+@media(min-width:900px){.taps{display:flex;flex-wrap:wrap;justify-content:center}.taps li{width:calc(20% - 16px)}}
+@media(prefers-reduced-motion:reduce){.luces i,.clock i{animation:none}.cartel{transition:none}}
+
+/* ---------- BLANCA 22/12/2026: blanco, rosa y dorado; sin violeta ---------- */
+:root{--night:#fff;--plum:#fff;--violet:#d63d79;--ink:#2e1a2b;--soft:#57444f;--muted:#75616c;--mint:#c2562f;--gold:#a9551f;--glass:#fff;--glass2:#fff;--line:#f0d9dc;--dawn:#fff;--dawn-ink:#2e1a2b;--dawn-muted:#65525d;--oro:#f0be62;--grad:linear-gradient(100deg,#ff8fb4,#ffb59a 55%,#f7cf7c)}
+body{background:#fff}
+em{background:linear-gradient(100deg,#d63d79,#c2562f)!important;-webkit-background-clip:text!important;background-clip:text!important}
+*{backdrop-filter:none!important}
+.rv,.js .rv{opacity:1!important;transform:none!important;transition:none!important}
+section,.ns,.try,.msjs,.elegi,.dentro,.app,.todo,.dawn2{background:#fff!important}
+.msjs,.dentro,.todo,.try{background:#fff6f4!important}
+.kick{letter-spacing:.1em;font-size:13px}
+.hero{background:radial-gradient(75% 40% at 78% 62%,#ffe0e4,transparent 72%),radial-gradient(90% 34% at 10% 0,#fff0dc,transparent 75%),#fff}
+.luces path{stroke:#dcb98a}.luces i{box-shadow:0 0 10px 2px color-mix(in srgb,var(--c) 60%,transparent);--c:#f0be62!important}.luces i:nth-child(odd){--c:#f58aac!important}
+.moon{background:radial-gradient(circle at 40% 38%,#fff,#ffe3d6 50%,transparent 72%)}.calmdots{display:none}
+.clock i{background:#f0be62;box-shadow:0 0 10px #f0be62}
+.bubble{background:#fff;color:#57444f;box-shadow:0 8px 20px rgba(120,50,70,.13)}.pophint{background:#fff;color:#a9551f;border-color:#f0be62}
+.pila>*{box-shadow:0 18px 38px rgba(120,50,70,.22)}.pila .p5{box-shadow:0 18px 40px rgba(120,50,70,.3)}
+.mq{background:#fff6f4}
+.pain,.step,.tried div,.ns-note,.fit div,.faq details,.item,.chs button{background:#fff;border-color:#f0d9dc;box-shadow:0 10px 28px rgba(120,50,70,.07)}
+.pedal.acc{background:#fff0ee}.pedal.acc .lbl{color:#c5304f}.pedal.fre{background:#fff7e8}.pedal.fre .meter i{background:linear-gradient(90deg,#f0be62,#f9dfa8)}.meter{background:#f3e3e4}
+.nsfig .body{fill:#fff6f4;stroke:#e3c4c8}.nsfig-ctl{background:#f8e9e9}.nsfig-ctl button[aria-pressed=true]{background:#fff}
+.nsfig.modo-calma .halo-c{stop-color:#f7cf7c}.nsfig.modo-calma .spine,.nsfig.modo-calma .nv.vago path{stroke:#dd9a3c}.nsfig.modo-calma .org{fill:#fdeccb;stroke:#dd9a3c}.nsfig.modo-calma .heart{fill:#dd9a3c}.nsfig.modo-calma .pulses-v circle{fill:#dd9a3c}.nsfig.modo-alerta .nv.vago path,.nsfig.modo-calma .nv.acc path{stroke:#ecd8da}
+.ring{border-color:#efb9c4}.orb,.screen .mini{background:radial-gradient(circle at 35% 30%,#fff,#ffdfe6 35%,#ff9dbb 72%,#ffb59a);box-shadow:0 0 60px rgba(255,143,180,.5)}
+.trybtn button{background:#2e1a2b;color:#fff;border:0}
+.science div{border-color:#f0be62}
+.msj img{border-color:#f0d9dc;box-shadow:0 12px 28px rgba(120,50,70,.12)}
+.hoja{background:#fff6f4;border-color:#f0d9dc;box-shadow:none}.hjs img,.hoja img{box-shadow:0 14px 32px rgba(120,50,70,.16)}
+.btn{box-shadow:0 12px 30px rgba(240,120,150,.34),inset 0 -3px 0 rgba(150,50,40,.12)}
+.lib .est{margin-top:44px}.lib .hjs{margin-top:10px}.estt{max-width:62ch}.estt h3{font-size:clamp(25px,4.6vw,34px)}.estt p{margin-top:10px;font-size:17px;color:var(--soft)}.lib .center .btn{margin-top:20px}.lib .hjs figure:nth-child(even){margin-top:0}
+.sw{background:#f8e9e9}.sw [aria-pressed=true]{background:#2e1a2b;color:#fff}.disp{background:#1d1119;border-color:#1d1119!important;box-shadow:0 24px 54px rgba(120,50,70,.28)}
+.app{background:linear-gradient(#fff,#fff1ee 45%,#fff)!important}
+#vplay.p::after{color:#c22f69;text-align:center;font-family:sans-serif;padding-left:4px}
+#rch button{background:#fff;border-color:#f0d9dc;color:var(--ink)}#rch [aria-pressed=true]{background:#2e1a2b;color:#fff;border-color:#2e1a2b}
+.caja{background:#fff;border:1.5px solid #f0be62;box-shadow:0 24px 60px rgba(120,50,70,.12)}.caja::before{background:linear-gradient(90deg,#f58aac,#ffb59a 50%,#f58aac)}
+.mono{background:radial-gradient(ellipse 25px 17px at 27px 26px,transparent 55%,#ee6d97 57% 98%,transparent),radial-gradient(ellipse 25px 17px at 85px 26px,transparent 55%,#ee6d97 57% 98%,transparent),radial-gradient(circle 11px at 56px 34px,#d63d79 96%,transparent)}
+.taps img{box-shadow:0 10px 24px rgba(120,50,70,.17)}.mas li{background:#fff1ee}.pzc b{color:#c22f69}
+.dawn{padding-top:clamp(50px,6.5vw,84px)}.dawn .kick,.dawn2 .kick,.final .kick{color:#a9551f}
+.lista{margin-top:26px;border:1px solid #f0d9dc;border-radius:20px;background:#fff6f4;padding:0 14px}.lista summary{cursor:pointer;list-style:none;padding:18px 4px;font-weight:900;font-size:17px;display:flex;align-items:center;gap:4px 12px;flex-wrap:wrap}.lista summary::-webkit-details-marker{display:none}.lista summary::before{content:"+";font-size:26px;line-height:1;color:#c22f69}.lista[open] summary::before{content:"–"}.lista small{font-weight:600;font-size:14px;color:var(--muted)}.lista[open]{padding-bottom:18px}.lista .item .ph{background:#ffe9e4}
+.tier h3 small{background:#2e1a2b}
+.total{background:linear-gradient(160deg,#fff0ec,#fff7e6);border:1.5px solid #f0be62;box-shadow:0 24px 60px rgba(120,50,70,.14)}.total::before{display:none}.total .bfl{background:#c22f69;color:#fff;letter-spacing:.06em;font-size:13px}.total a:not(.btn){color:#2e1a2b}.pz b{background:linear-gradient(100deg,#d63d79,#c2562f)!important;-webkit-background-clip:text!important;background-clip:text!important}
+.stick{background:#fff;border-color:#f0d9dc;box-shadow:0 -8px 26px rgba(120,50,70,.12)}
+.cartel{border:1px solid #f0d9dc}
+.final{background:linear-gradient(#fff,#ffe9e4 30%,#fff3dd 78%,#fff)!important;padding-top:40px}
+.final>.w:first-child{display:flex;flex-direction:column;align-items:center;gap:18px}.final h2{font-size:clamp(32px,7.6vw,56px)}
+.abanico{position:relative;width:min(560px,100%);aspect-ratio:560/330;margin-bottom:12px}.abanico>*{position:absolute;border-radius:9px;box-shadow:0 16px 34px rgba(120,50,70,.22)}
+.abanico>:nth-child(1){width:29%;left:3%;top:22%;rotate:-12deg}.abanico>:nth-child(2){width:28%;left:18%;top:7%;rotate:-6deg;background:#fff}.abanico>:nth-child(4){width:28%;right:13%;top:10%;rotate:8deg}.abanico>:nth-child(3){width:33%;left:33%;top:5%;z-index:2}.abanico span{width:20%;right:2%;top:27%;rotate:11deg;z-index:3;padding:4px;background:#1d1119;border-radius:17px}.abanico span img{border-radius:13px;width:100%}
+.pasos{list-style:none;counter-reset:p;margin:14px 0 0;padding:0;display:grid;gap:12px;width:100%;max-width:900px;text-align:left}.pasos li{counter-increment:p;background:#fff;border:1px solid #f0d9dc;border-radius:20px;padding:18px 20px 18px 74px;position:relative}.pasos li::before{content:counter(p);position:absolute;left:18px;top:18px;width:40px;height:40px;border-radius:50%;background:var(--grad);display:grid;place-items:center;font:800 20px var(--disp)}.pasos b{display:block;font-size:17.5px}.pasos span{color:var(--soft);font-size:15.5px}
+.final .pzc{margin:10px 0 0}.final .pzc small{color:var(--soft)}.final .under{font-size:14px}.final .social{margin-top:46px}
+@media(min-width:800px){.pasos{grid-template-columns:repeat(3,1fr)}.pasos li{padding:72px 20px 20px}}
 </style>
 <script>(function(){const pixelIds = ["632414495357979"];
 
@@ -351,33 +526,38 @@ const clarityTags = null;
     })();</script></head>
 <body><div hidden><input type="hidden" id="store-id" value="12b750fa-ea9d-4c13-9ab2-3022773f66b5"><input type="hidden" id="supabase-url" value="https://sb.impultienda.ar"><input type="hidden" id="supabase-anon-key" value="sb_publishable_9ZNdIH6fdiMnVK_JC3m1bQ_8n3XCB2K"></div>
 
-<a class="bf" href="#oferta"><span class="tag">OFERTA ESPECIAL</span><span class="txt">−65 % en tu journal y todos los bonos</span><span class="cd" data-cd><b data-d>0</b>d <b data-h>00</b>:<b data-m>00</b>:<b data-s>00</b></span></a>
-
 <!-- ============ HERO ============ -->
+<a class="cinta nav26" href="#oferta" hidden>🎄 <b>Especial de Navidad</b> <span>Journal + app + todos los regalos</span></a>
 <header class="hero">
-  <div class="stars"></div>
-  <canvas class="fall" id="fall" aria-hidden="true"></canvas>
+  <div class="luces" aria-hidden="true"><svg viewBox="0 0 400 46" preserveAspectRatio="none"><path d="M0 4Q50 40 100 8T200 8T300 8T400 4" fill="none" stroke="#8d6bc4" stroke-width="1.5" vector-effect="non-scaling-stroke"/></svg><i style="left:4%;top:14px;--c:#f5c76b;--r:0.0s"></i><i style="left:12%;top:22px;--c:#ff7fae;--r:1.2s"></i><i style="left:20%;top:15px;--c:#d3bbff;--r:2.4s"></i><i style="left:29%;top:10px;--c:#ffb59a;--r:0.6s"></i><i style="left:37%;top:16px;--c:#f5c76b;--r:1.8s"></i><i style="left:45%;top:16px;--c:#ff7fae;--r:0.0s"></i><i style="left:54%;top:9px;--c:#d3bbff;--r:1.2s"></i><i style="left:62%;top:14px;--c:#f5c76b;--r:2.4s"></i><i style="left:70%;top:18px;--c:#ffb59a;--r:0.6s"></i><i style="left:79%;top:10px;--c:#ff7fae;--r:1.8s"></i><i style="left:87%;top:14px;--c:#d3bbff;--r:0.0s"></i><i style="left:95%;top:10px;--c:#f5c76b;--r:1.2s"></i></div>
+  
+  
   <div class="w">
-    <span class="clock"><i></i><b>Para cuando estás a mil</b></span>
+    <span class="clock"><i></i><b>Regalate un rato de calma</b></span>
     <div class="hero-grid">
       <div class="hero-copy">
-        <span class="kick">✦ Journal imprimible + app · para la ansiedad y para conocerte</span>
+        <span class="kick">✦ Journal de escritura terapéutica y creativa + app</span>
         <h1>Tu cabeza no para. Tu cuerpo no afloja. <em>Bajá las revoluciones.</em></h1>
         <p class="lead">En 5 a 10 minutos por día escribís lo que te da vueltas y hacés una práctica corta para que el cuerpo baje. Con la consigna exacta, desde el primer día.</p>
-        <div class="checks"><span>Sin hoja en blanco</span><span>Sin meditar horas</span><span>Más de 500 páginas para imprimir</span><span>También en el celular</span><span>Acceso inmediato</span></div>
+        <div class="checks"><span>Sin hoja en blanco</span><span>Sin meditar horas</span><span>Para imprimir</span><span>También en el celu y la compu</span><span>Acceso inmediato</span></div>
         <a class="btn" href="#oferta">Quiero bajar las revoluciones ✦</a>
+        <p class="son">🤍 <b>Más de 2.500 mujeres</b> ya tienen el suyo</p>
         <div class="under" style="justify-content:flex-start"><span>🔒 Pago único y seguro</span><span>⚡ Llega a tu mail al instante</span></div>
       </div>
       <div class="thoughts">
         <div class="moon" aria-hidden="true"></div>
         <div class="calmdots"></div>
         <p class="pophint" id="pophint">👆 Tocá un pensamiento para soltarlo</p>
-        <img class="mock" src="assets/1793393618463_hero-640-fca47a06.webp" alt="" loading="eager">
-        <button type="button" class="bubble" style="top:6%;left:0;--t:10s">¿y si mañana sale todo mal?</button>
-        <button type="button" class="bubble" style="top:17%;right:0;--t:8s;--d:-2s">no contesté ese mensaje</button>
-        <button type="button" class="bubble" style="bottom:20%;left:0;--t:11s;--d:-4s">tengo que, tengo que…</button>
-        <button type="button" class="bubble" style="bottom:8%;right:2%;--t:9s;--d:-1s">¿por qué dije eso?</button>
-        <button type="button" class="bubble" style="top:47%;right:0;--t:12s;--d:-6s">mañana voy a estar destruida</button>
+        <div class="pila">
+          <img class="p1" src="img/p-emociones-04.webp" alt=""><img class="p2" src="img/p-journal-16.webp" alt="Hoja «Lo que estoy cargando»">
+          <img class="p3" src="img/p-journal-04.webp" alt="Hoja «Yo soy»"><img class="p4" src="img/t-01.webp" alt="Tapa del Journal de Escritura Terapéutica y Creativa">
+          <span class="p5"><img src="img/rec-celu.webp" alt="La app del Journal"></span>
+        </div>
+        <button type="button" class="bubble" style="top:3%;left:0;--t:10s">¿y si mañana sale todo mal?</button>
+        <button type="button" class="bubble" style="top:9%;right:0;--t:8s;--d:-2s">no contesté ese mensaje</button>
+        <button type="button" class="bubble" style="bottom:6%;left:0;--t:11s;--d:-4s">tengo que, tengo que…</button>
+        <button type="button" class="bubble" style="bottom:-4%;right:2%;--t:9s;--d:-1s">¿por qué dije eso?</button>
+        <button type="button" class="bubble" style="bottom:9%;right:0;--t:12s;--d:-6s">mañana voy a estar destruida</button>
         <p class="released" id="released" aria-live="polite"></p>
       </div>
     </div>
@@ -408,6 +588,19 @@ const clarityTags = null;
   </div>
 </section>
 
+<!-- ============ MENSAJES ============ -->
+<section class="msjs"><div class="w">
+  <div class="center stack-y"><span class="kick">Mensajes reales</span><h2>Lo que me escriben <em>cuando empiezan</em></h2></div>
+  <div class="fila msj" tabindex="0" aria-label="Mensajes de clientas"><img src="img/m-19.webp" alt="Mensaje real de una clienta" loading="lazy"><img src="img/m-14.webp" alt="Mensaje real de una clienta" loading="lazy"><img src="img/m-4.webp" alt="Mensaje real de una clienta" loading="lazy"><img src="img/m-15.webp" alt="Mensaje real de una clienta" loading="lazy"><img src="img/m-21.webp" alt="Mensaje real de una clienta" loading="lazy"><img src="img/m-16.webp" alt="Mensaje real de una clienta" loading="lazy"><img src="img/m-3.webp" alt="Mensaje real de una clienta" loading="lazy"><img src="img/m-20.webp" alt="Mensaje real de una clienta" loading="lazy"><img src="img/m-6.webp" alt="Mensaje real de una clienta" loading="lazy"><img src="img/m-5.webp" alt="Mensaje real de una clienta" loading="lazy"><img src="img/m-1.webp" alt="Mensaje real de una clienta" loading="lazy"><img src="img/m-2.webp" alt="Mensaje real de una clienta" loading="lazy"></div>
+  <p class="desl">Deslizá para leer más →</p>
+</div></section>
+
+<!-- ============ ELEGI ============ -->
+<section class="elegi"><div class="w">
+  <div class="center stack-y"><span class="kick">Probalo ahora</span><h2>¿Cómo <em>estás hoy?</em></h2><p class="lead">Tocá lo que más se te parece y mirá una hoja de tu journal para eso.</p></div>
+  <div class="eleg"><div class="chs" id="chs"></div><div class="hoja" id="hoja" aria-live="polite"><img id="himg" loading="lazy" src="img/p-vaciar-02.webp" alt="" width="560" height="792"><p id="htxt"></p></div></div>
+</div></section>
+
 <!-- ============ NERVOUS SYSTEM ============ -->
 <section class="ns">
   <div class="w">
@@ -420,7 +613,7 @@ const clarityTags = null;
   <svg viewBox="0 0 320 420" role="img" aria-labelledby="nsfig-t">
     <title id="nsfig-t">Ilustración del sistema nervioso: cerebro, médula y nervios que llegan al corazón, los pulmones y el estómago</title>
     <defs>
-      <radialGradient id="nsg-brain" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#ffd6e5"/><stop offset=".6" stop-color="#f38bb0"/><stop offset="1" stop-color="#8f52c9"/></radialGradient>
+      <radialGradient id="nsg-brain" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#ffd6e5"/><stop offset=".6" stop-color="#f38bb0"/><stop offset="1" stop-color="#e8745f"/></radialGradient>
       <radialGradient id="nsg-halo" cx="50%" cy="50%" r="50%"><stop offset="0" class="halo-c" stop-opacity=".55"/><stop offset="1" class="halo-c" stop-opacity="0"/></radialGradient>
       <filter id="nsg-glow"><feGaussianBlur stdDeviation="3"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
     </defs>
@@ -533,38 +726,21 @@ const clarityTags = null;
       <div class="step rv"><span class="n">2</span><h3>Calmá el cuerpo</h3><p>Una respiración, un anclaje o un sonido de la app. Le das al sistema nervioso la señal de que el peligro pasó.</p></div>
       <div class="step rv"><span class="n">3</span><h3>Soltá y ordená</h3><p>Una página del journal para ponerle nombre a lo que sentís y decidir qué hacés con eso mañana. Y a dormir.</p></div>
     </div>
-    <p class="center" style="margin-top:34px;font-family:var(--disp);font-size:clamp(20px,3vw,26px)">Todo lo que vas a hacer <em>tiene base científica.</em></p>
+    <p class="center" style="margin-top:34px;font-family:var(--disp);font-size:clamp(20px,3vw,26px)">Lo que encontraron <em>los estudios</em></p>
     <div class="science">
       <div class="rv"><b>9 minutos antes</b>se durmieron quienes escribieron 5 minutos su lista de pendientes antes de acostarse. Universidad de Baylor, 2018.</div>
-      <div class="rv"><b>Menos ansiedad</b>en personas que escribieron 15 minutos, 3 veces por semana, durante un mes. Smyth y otros, 2018.</div>
       <div class="rv"><b>5 minutos por día</b>de respiración con exhalación larga mejoraron el ánimo y bajaron la activación. Stanford, 2023.</div>
       <div class="rv"><b>Más bienestar</b>en quienes escribieron cada semana por qué estaban agradecidas, frente a quienes anotaban molestias. Emmons y McCullough, 2003.</div>
     </div>
-    <div class="gal" aria-label="Páginas reales del journal"><div class="gal-track">
-      <img src="assets/1793393636439_descarga-2-d3b119cd.webp" alt="Página de Sacá todo de tu cabeza" loading="lazy">
-      <img src="assets/1793393633081_journal-6-fbca5c19.webp" alt="Página del journal" loading="lazy">
-      <img src="assets/1793393640578_emociones-4-e0787d5b.webp" alt="Página de Poné en palabras lo que sentís" loading="lazy">
-      <img src="assets/1793393629502_creencias-2-f4cac6c2.webp" alt="Página de Desafiá tus creencias" loading="lazy">
-      <img src="assets/1793393651221_pintar-3-c6a7cedb.webp" alt="Página para colorear" loading="lazy">
-      <img src="assets/1793393644276_gratitud-3-1d4c7d6d.webp" alt="Página de gratitud" loading="lazy">
-      <img src="assets/1793393647993_creativo-4-d741d7c8.webp" alt="Página creativa" loading="lazy">
-      <img src="assets/1793393661966_descarga-4-4af7ceba.webp" alt="Página de descarga" loading="lazy">
-      <img src="assets/1793393665270_emociones-5-cf80a8f9.webp" alt="Página de emociones" loading="lazy">
-      <img src="assets/1793393658755_journal-8-2ee11420.webp" alt="Página del journal" loading="lazy">
-      <img src="assets/1793393636439_descarga-2-d3b119cd.webp" alt="" loading="lazy">
-      <img src="assets/1793393633081_journal-6-fbca5c19.webp" alt="" loading="lazy">
-      <img src="assets/1793393640578_emociones-4-e0787d5b.webp" alt="" loading="lazy">
-      <img src="assets/1793393629502_creencias-2-f4cac6c2.webp" alt="" loading="lazy">
-      <img src="assets/1793393651221_pintar-3-c6a7cedb.webp" alt="" loading="lazy">
-      <img src="assets/1793393644276_gratitud-3-1d4c7d6d.webp" alt="" loading="lazy">
-      <img src="assets/1793393647993_creativo-4-d741d7c8.webp" alt="" loading="lazy">
-      <img src="assets/1793393661966_descarga-4-4af7ceba.webp" alt="" loading="lazy">
-      <img src="assets/1793393665270_emociones-5-cf80a8f9.webp" alt="" loading="lazy">
-      <img src="assets/1793393658755_journal-8-2ee11420.webp" alt="" loading="lazy">
-    </div></div>
-    <p class="center" style="color:var(--muted);font-size:13.5px;margin-top:10px">Páginas reales del journal · más de 500 consignas</p>
-  </div>
+    </div>
 </section>
+
+<!-- ============ POR DENTRO ============ -->
+<section class="dentro"><div class="w">
+  <div class="center stack-y"><span class="kick">Páginas reales</span><h2>Mirá tu journal <em>por dentro</em></h2><p class="lead">Cada hoja ya trae la pregunta: no arrancás de una hoja en blanco.</p></div>
+  <div class="fila hjs" tabindex="0" aria-label="Hojas reales del journal"><figure><img src="img/p-journal-28.webp" alt="" loading="lazy" width="560" height="792"><figcaption>Lo que despierta mis emociones</figcaption></figure><figure><img src="img/p-creencias-06.webp" alt="" loading="lazy" width="560" height="792"><figcaption>¿Estás viendo toda la realidad?</figcaption></figure><figure><img src="img/p-journal-84.webp" alt="" loading="lazy" width="560" height="792"><figcaption>El museo de los momentos</figcaption></figure><figure><img src="img/p-emociones-08.webp" alt="" loading="lazy" width="560" height="792"><figcaption>Termómetro emocional</figcaption></figure><figure><img src="img/p-journal-86.webp" alt="" loading="lazy" width="560" height="792"><figcaption>Cartas que nunca envié</figcaption></figure><figure><img src="img/p-creativo-08.webp" alt="" loading="lazy" width="560" height="792"><figcaption>Inventá algo que no existe</figcaption></figure><figure><img src="img/p-gratitud-12.webp" alt="" loading="lazy" width="560" height="792"><figcaption>Algo de mí que agradezco</figcaption></figure><figure><img src="img/p-vaciar-04.webp" alt="" loading="lazy" width="560" height="792"><figcaption>¿Qué tengo en mi cabeza?</figcaption></figure><figure><img src="img/p-creencias-02.webp" alt="" loading="lazy" width="560" height="792"><figcaption>No todo lo que pensás es un hecho</figcaption></figure><figure><img src="img/p-journal-42.webp" alt="" loading="lazy" width="560" height="792"><figcaption>Estoy agradecida por…</figcaption></figure><figure><img src="img/p-creativo-04.webp" alt="" loading="lazy" width="560" height="792"><figcaption>Si esto no fuera un sol</figcaption></figure></div>
+  <div class="center"><a class="btn" href="#oferta">Quiero estas hojas ✦</a></div>
+</div></section>
 
 <!-- ============ AUTOCONOCIMIENTO ============ -->
 <section style="background:linear-gradient(180deg,#1a0c33,var(--night))">
@@ -572,43 +748,49 @@ const clarityTags = null;
     <div class="center stack-y">
       <span class="kick">No es solo para bajar</span>
       <h2>Es para <em>conocerte.</em></h2>
-      <p class="lead">Cuando la cabeza baja, aparece lo importante. El journal trae más de 500 consignas imprimibles para entender qué sentís, de dónde vienen tus pensamientos y qué querés para vos.</p>
+      <p class="lead">Cuando la cabeza baja, aparece lo importante. El journal trae consignas para imprimir para entender qué sentís, de dónde vienen tus pensamientos y qué querés para vos.</p>
     </div>
     <div class="pains" style="margin-top:30px">
-      <div class="pain rv"><span class="ico">🪞</span><h3>Quién sos hoy</h3><p>Preguntas para mirarte con honestidad y sin juicio: qué te importa, qué te pesa, qué necesitás.</p></div>
-      <div class="pain rv"><span class="ico">💬</span><h3>Poné en palabras lo que sentís</h3><p>Para ponerle nombre a cada emoción y que deje de ser un nudo sin forma.</p></div>
-      <div class="pain rv"><span class="ico">🔍</span><h3>Desafiá tus creencias</h3><p>Para descubrir esas frases que te repetís desde siempre y elegir cuáles seguir creyendo.</p></div>
-      <div class="pain rv"><span class="ico">🎨</span><h3>Escritura creativa y colorear</h3><p>Para cuando las palabras no alcanzan: dibujar, pintar y jugar también es conocerte.</p></div>
-      <div class="pain rv"><span class="ico">🙏</span><h3>Gratitud</h3><p>Para entrenar la mirada en lo bueno que ya está, todos los días.</p></div>
-      <div class="pain rv"><span class="ico">🖨️</span><h3>En papel o en pantalla</h3><p>Imprimís las páginas que quieras, cuando quieras, o las completás en el celular. Son tuyas para siempre.</p></div>
+      <div class="pain rv"><img class="mini-h" src="img/p-journal-04.webp" alt="" loading="lazy"><h3>Quién sos hoy</h3><p>Preguntas para mirarte con honestidad y sin juicio: qué te importa, qué te pesa, qué necesitás.</p></div>
+      <div class="pain rv"><img class="mini-h" src="img/p-emociones-04.webp" alt="" loading="lazy"><h3>Poné en palabras lo que sentís</h3><p>Para ponerle nombre a cada emoción y que deje de ser un nudo sin forma.</p></div>
+      <div class="pain rv"><img class="mini-h" src="img/p-creencias-02.webp" alt="" loading="lazy"><h3>Desafiá tus creencias</h3><p>Para descubrir esas frases que te repetís desde siempre y elegir cuáles seguir creyendo.</p></div>
+      <div class="pain rv"><img class="mini-h" src="img/p-creativo-08.webp" alt="" loading="lazy"><h3>Escritura creativa y colorear</h3><p>Para cuando las palabras no alcanzan: dibujar, pintar y jugar también es conocerte.</p></div>
+      <div class="pain rv"><img class="mini-h" src="img/p-gratitud-04.webp" alt="" loading="lazy"><h3>Gratitud</h3><p>Para entrenar la mirada en lo bueno que ya está, todos los días.</p></div>
+      <div class="pain rv"><img class="mini-h" src="img/p-vaciar-02.webp" alt="" loading="lazy"><h3>En papel o en pantalla</h3><p>Imprimís las páginas que quieras, cuando quieras, o las completás en el celular. Son tuyas para siempre.</p></div>
     </div>
   </div>
 </section>
 
+<!-- ============ CREENCIAS Y METAS ============ -->
+<section class="lib" id="libros"><div class="w">
+  <div class="center stack-y"><span class="kick">Los libros, por dentro</span><h2>Mirá lo que te contás. <em>Y elegí a dónde vas.</em></h2></div>
+  <div class="est"><div class="estt"><h3>Desafiá tus creencias</h3><p>Un libro de 20 páginas para agarrar eso que te repetís («no puedo», «siempre me pasa», «no soy suficiente») y ponerlo a prueba, hoja por hoja.</p></div>
+  <div class="fila hjs" tabindex="0" aria-label="Páginas de Desafiá tus creencias"><figure><img src="img/n-06-0.webp" alt="" loading="lazy" width="480" height="679"><figcaption>Desafiá tus creencias</figcaption></figure><figure><img src="img/n-06-1.webp" alt="" loading="lazy" width="480" height="679"><figcaption>No todo lo que pensás es un hecho</figcaption></figure><figure><img src="img/n-06-2.webp" alt="" loading="lazy" width="480" height="679"><figcaption>¿Qué historias estás dando por ciertas?</figcaption></figure><figure><img src="img/n-06-4.webp" alt="" loading="lazy" width="480" height="679"><figcaption>¿Qué te decís sin darte cuenta?</figcaption></figure><figure><img src="img/n-06-5.webp" alt="" loading="lazy" width="480" height="679"><figcaption>¿Estás viendo toda la realidad?</figcaption></figure><figure><img src="img/n-06-8.webp" alt="" loading="lazy" width="480" height="679"><figcaption>¿Qué pruebas tenés?</figcaption></figure><figure><img src="img/n-06-12.webp" alt="" loading="lazy" width="480" height="679"><figcaption>¿Quién sos más allá de esa etiqueta?</figcaption></figure><figure><img src="img/n-06-14.webp" alt="" loading="lazy" width="480" height="679"><figcaption>¿Qué empezarías a hacer?</figcaption></figure><figure><img src="img/n-06-16.webp" alt="" loading="lazy" width="480" height="679"><figcaption>¿Y si pusieras a prueba esa creencia?</figcaption></figure><figure><img src="img/n-06-18.webp" alt="" loading="lazy" width="480" height="679"><figcaption>Ya no tenés que creer todo lo que pensás</figcaption></figure></div></div>
+  <div class="est"><div class="estt"><h3>Tus metas y tu 2027</h3><p>Escribís qué querés, por qué te importa y cuál es el primer paso. Después marcás tus hábitos día por día.</p></div>
+  <div class="fila hjs" tabindex="0" aria-label="Páginas de metas y futuro"><figure><img src="img/n-24-3.webp" alt="" loading="lazy" width="480" height="679"><figcaption>Mis metas y mi plan de acción</figcaption></figure><figure><img src="img/n-02-12.webp" alt="" loading="lazy" width="480" height="679"><figcaption>Escribí tu futuro</figcaption></figure><figure><img src="img/n-00-11.webp" alt="" loading="lazy" width="480" height="679"><figcaption>La ventana de mi futuro amable</figcaption></figure><figure><img src="img/n-02-10.webp" alt="" loading="lazy" width="480" height="679"><figcaption>Construí tu nueva identidad</figcaption></figure><figure><img src="img/n-24-1.webp" alt="" loading="lazy" width="480" height="679"><figcaption>Mis hábitos del mes</figcaption></figure><figure><img src="img/n-00-9.webp" alt="" loading="lazy" width="480" height="679"><figcaption>La galería de mis sueños</figcaption></figure><figure><img src="img/n-00-67.webp" alt="" loading="lazy" width="480" height="679"><figcaption>Lo que nadie ve del camino</figcaption></figure></div></div>
+  <div class="center"><a class="btn" href="#oferta">Quiero estos libros ✦</a></div>
+</div></section>
+
 <!-- ============ APP ============ -->
-<section style="background:radial-gradient(70% 60% at 30% 50%,#2a1450,var(--night) 70%)">
-  <div class="w">
-    <div class="center stack-y">
-      <span class="kick">Nuevo · Rincón de Calma</span>
-      <h2>Tus páginas para imprimir y tu app. <em>Todo en un mismo lugar.</em></h2>
-      <p class="lead">Entrás con el mail de tu compra, sin contraseña. Ahí están tu journal y todos tus regalos para descargar e imprimir, la carta del día, el nuevo Rincón de Calma y ejercicios para tu nervio vago para bajar en cualquier momento.</p>
-    </div>
-    <style>.appvid{margin:30px auto 0;display:flex;flex-direction:column;align-items:center;gap:14px}.appvid-t{margin:0;font-family:var(--disp,Georgia,serif);font-size:clamp(21px,4.8vw,27px);line-height:1.2;text-align:center}.appvid-t em{font-style:italic;color:var(--rose,#ff7fae)}.appvid-ph{width:min(290px,76vw);aspect-ratio:540/1168;padding:9px;border-radius:46px;background:linear-gradient(160deg,#3a2556,#140a26);border:1px solid rgba(255,255,255,.16);box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 90px rgba(255,127,174,.3)}.appvid-ph video{display:block;width:100%;height:100%;object-fit:cover;border-radius:37px;background:#1a0f2c}</style>
-    <figure class="appvid rv"><p class="appvid-t">Mirá la app <em>por dentro</em></p><div class="appvid-ph"><video autoplay muted loop playsinline preload="metadata" poster="assets/app-es.jpg" aria-label="Recorrido por la app del Journal en el celular"><source src="assets/app-es.mp4" type="video/mp4"></video></div></figure>
-    <div class="app-grid">
-<figure class="appshot rv"><img src="assets/app-pantallas.jpg" alt="Tu app del journal en el celular: tu journal, tus regalos, la carta del día y lo nuevo" loading="lazy"><figcaption>Tu app, tal cual la vas a ver: entrás con tu mail y está todo ahí.</figcaption></figure>
-      </div></div>
-      <div class="feat">
-        <div class="rv"><b>🫁 Respiraciones guiadas</b><p>Un círculo que se infla y se desinfla. Suspiro doble, 4-6, 4-7-8 para dormir y caja. Con vibración suave.</p></div>
-        <div class="rv"><b>🌧 Sonidos para bajar</b><p>Lluvia, mar, fuego, viento y ruido marrón. Los mezclás y se apagan solos cuando te dormís.</p></div>
-        <div class="rv"><b>📓 Todo en un solo lugar</b><p>Tu journal, tus regalos y el plan de 21 noches en el celular. Entrás con tu mail, sin contraseña.</p></div>
-        <div class="rv"><b>🌡 Termómetro y racha</b><p>Marcás cuánto estás a mil antes y después. Ves con tus ojos cuánto bajaste.</p></div>
-        <div class="rv"><b>✦ LIA, tu compañera</b><p>Una inteligencia artificial que te acompaña cuando te trabás escribiendo.</p></div>
-        <div class="rv"><b>🧠 Simpático vs. parasimpático</b><p>Una lección de 2 minutos para entender qué te pasa y cómo pisar el freno.</p></div>
-      </div>
-    </div>
+<section class="app" id="app"><div class="w">
+  <div class="center stack-y"><span class="kick">Tu app, por dentro</span><h2>Mirá todo lo que <em>vas a tener en la mano</em></h2><p class="lead">Es la app de verdad, grabada. Tocá cualquier parte para verla.</p></div>
+  <div class="rec">
+    <div class="recv"><div class="sw" role="group" aria-label="Cómo querés verla"><button type="button" data-d="celu" aria-pressed="true">En el celu</button><button type="button" data-d="compu" aria-pressed="false">En la compu</button></div>
+      <div class="disp celu"><video id="vapp" muted loop playsinline preload="none" poster="img/rec-celu.webp" aria-label="Recorrido por la app del Journal"><source src="img/rapido-celu.mp4" type="video/mp4"></video><button type="button" id="vplay" aria-label="Pausar o seguir el video"></button></div></div>
+    <div class="recp"><p id="rtxt" aria-live="off"></p><div id="rch"><button type="button" aria-pressed="false">🏡 Tu inicio<small>Entrás con tu mail y elegís qué tenés ganas de hacer.</small></button><button type="button" aria-pressed="false">📔 Cuadernos<small>Todos tus cuadernos, para escribir desde el celu.</small></button><button type="button" aria-pressed="false">✍️ Escribir<small>Cada página trae su dibujo, su explicación y sus preguntas.</small></button><button type="button" aria-pressed="false">🌿 Mi momento de hoy<small>Decís cómo llegás y cuánto tiempo tenés. Te arma el recorrido.</small></button><button type="button" aria-pressed="false">🔮 Tu señal<small>Barajás, tocás una carta y te da una frase y una pregunta para escribir.</small></button><button type="button" aria-pressed="false">🎨 Pintar<small>Láminas para colorear con el dedo cuando no querés ni pensar.</small></button><button type="button" aria-pressed="false">🎡 La rueda de tu mes<small>Mirás cómo está cada parte de tu vida y cuál te pide cuidado.</small></button><button type="button" aria-pressed="false">🗓️ Agenda<small>Lo que elegiste hacer, día por día, para empezar 2027.</small></button><button type="button" aria-pressed="false">🫧 Rincón de Calma<small>Respiraciones guiadas y sonidos para que el cuerpo afloje.</small></button><button type="button" aria-pressed="false">☀️ Reto de 7 días<small>Un audio y una página cortita por día.</small></button></div></div>
   </div>
-</section>
+</div></section>
+
+<!-- ============ TODO JUNTO ============ -->
+<section class="todo"><div class="w">
+  <div class="caja"><span class="mono" aria-hidden="true"></span>
+    <div class="center stack-y"><span class="kick nav26" hidden>🎁 Tu regalo de Navidad para vos</span><h2>Todo esto <em>es tuyo</em></h2><p class="lead">Un solo pago. Se queda con vos para siempre.</p></div>
+    <ul class="taps"><li><img src="img/t-01.webp" alt="" loading="lazy"><span>Journal de Escritura Terapéutica y Creativa</span></li><li><img src="img/t-12.webp" alt="" loading="lazy"><span>Ebook «Tu sistema nervioso, explicado»</span></li><li><img src="img/n-14-0.webp" alt="" loading="lazy"><span>Preguntas poderosas para desbloquear tu mente</span></li><li><img src="img/n-24-3.webp" alt="" loading="lazy"><span>Mis metas y mis hábitos</span></li><li><img src="img/n-02-12.webp" alt="" loading="lazy"><span>Guía de journaling</span></li><li><img src="img/t-07.webp" alt="" loading="lazy"><span>Sacá todo de tu cabeza</span></li><li><img src="img/t-06.webp" alt="" loading="lazy"><span>Poné en palabras lo que sentís</span></li><li><img src="img/t-05.webp" alt="" loading="lazy"><span>Desafiá tus creencias</span></li><li><img src="img/t-03.webp" alt="" loading="lazy"><span>Journal creativo de escritura</span></li><li><img src="img/p-gratitud-04.webp" alt="" loading="lazy"><span>Páginas para colorear</span></li><li><img src="img/reto.webp" alt="" loading="lazy"><span>Reto «La mujer que ya sos», en audios</span></li><li><img src="img/t-11.webp" alt="" loading="lazy"><span>Planificador 2027</span></li></ul>
+    <ul class="mas"><li>🗓️ Plan de 21 noches</li><li>📝 La Descarga de 5 minutos</li><li>🆘 Kit SOS de 3 minutos</li><li>🫧 Rincón de Calma</li><li>💬 LIA, tu compañera de escritura</li><li>📱 La app completa</li></ul>
+    <p class="pzc" hidden><b></b><small>pago único, sin mensualidades</small></p>
+    <a class="btn" href="#oferta">Quiero todo esto ✦</a>
+  </div>
+</div></section>
 
 <!-- ============ OFFER (dawn) ============ -->
 <section class="dawn" id="oferta">
@@ -619,15 +801,15 @@ const clarityTags = null;
       <p class="lead">Lo armamos así a propósito: para que no te quede ninguna excusa entre vos y tu primera noche tranquila.</p>
     </div>
 
-    <div class="tier">
+    <details class="lista"><summary>Ver para qué sirve cada cosa<small>14 partes, una por una</small></summary><div class="tier">
       <h3><small>El corazón</small> Para bajar esta noche</h3>
       <div class="items">
-        <div class="item rv"><img src="assets/1793393618463_hero-640-fca47a06.webp" alt=""><div><b>Journal Bajá las Revoluciones</b><span class="obj">Más de 500 consignas para imprimir y en la app. <i>«Ya probé escribir y no me sirvió»:</i> esto no es un diario, es una descarga guiada.</span></div><span class="val inc">✓ incluido</span></div>
+        <div class="item rv"><img class="tp" src="img/t-01.webp" alt="" loading="lazy"><div><b>Journal de Escritura Terapéutica y Creativa</b><span class="obj">Para imprimir y en la app. <i>«Ya probé escribir y no me sirvió»:</i> esto no es un diario, es una descarga guiada.</span></div><span class="val inc">✓ incluido</span></div>
         <div class="item rv"><span class="ph">🗓</span><div><b>Plan de 21 noches <span class="new">NUEVO</span></b><span class="obj">Una consigna por noche, una hoja para marcar y un mail cada noche. <i>«Lo voy a abandonar»:</i> esta vez sabés qué hacer cada día.</span></div><span class="val inc">✓ incluido</span></div>
         <div class="item rv"><span class="ph">📝</span><div><b>La Descarga de 5 minutos <span class="new">NUEVO</span></b><span class="obj">Una hoja para la mesa de luz. <i>«No tengo tiempo»:</i> son 5 minutos antes de apagar la luz.</span></div><span class="val inc">✓ incluido</span></div>
         <div class="item rv"><span class="ph">🆘</span><div><b>Kit SOS: bajá tu sistema nervioso en 3 minutos <span class="new">NUEVO</span></b><span class="obj">Respiraciones, anclaje 5-4-3-2-1 y tarjetas somáticas. <i>«¿Y si escribo y me pongo peor?»:</i> tenés el freno a mano.</span></div><span class="val inc">✓ incluido</span></div>
         <div class="item rv"><span class="ph">🫁</span><div><b>Rincón de Calma en tu app <span class="new">NUEVO</span></b><span class="obj">Respiraciones guiadas que activan tu freno, sonidos para dormir, la lección del sistema nervioso, termómetro y racha. <i>«A la noche no puedo ni escribir»:</i> solo respirás y escuchás.</span></div><span class="val inc">✓ incluido</span></div>
-        <div class="item rv"><img src="https://jounalterapeutico.romimanfiesta.com/assets/ebook-sistema-nervioso.webp" alt="" style="object-position:50% 30%"><div><b>Ebook «Tu sistema nervioso, explicado» <span class="new">NUEVO</span></b><span class="obj">Fotos, esquemas, 12 ejercicios y un plan de 21 días, más ejercicios del nervio vago en tu app. <i>«No entiendo por qué me pongo así»:</i> por fin ves qué pasa en tu cuerpo y cómo pisar el freno.</span></div><span class="val inc">✓ incluido</span></div>
+        <div class="item rv"><img class="tp" src="img/t-12.webp" alt="" loading="lazy"><div><b>Ebook «Tu sistema nervioso, explicado» <span class="new">NUEVO</span></b><span class="obj">Fotos, esquemas, 12 ejercicios y un plan de 21 días, más ejercicios del nervio vago en tu app. <i>«No entiendo por qué me pongo así»:</i> por fin ves qué pasa en tu cuerpo y cómo pisar el freno.</span></div><span class="val inc">✓ incluido</span></div>
       </div>
     </div>
 
@@ -635,30 +817,29 @@ const clarityTags = null;
     <div class="tier">
       <h3><small>Regalo</small> Para ordenar la cabeza</h3>
       <div class="items">
-        <div class="item rv"><img src="assets/1793393795868_b5-480-e2dfac06.webp" alt=""><div><b>Sacá todo de tu cabeza</b><span class="obj"><i>«Tengo mil cosas a la vez»:</i> páginas para vaciar el ruido.</span></div><span class="val inc">✓ incluido</span></div>
-        <div class="item rv"><img src="assets/1793393788791_b3-480-5e7ce736.webp" alt=""><div><b>Poné en palabras lo que sentís</b><span class="obj"><i>«No sé qué me pasa»:</i> para nombrar la emoción y que pese menos.</span></div><span class="val inc">✓ incluido</span></div>
-        <div class="item rv"><img src="assets/1793393784866_b2-480-7c2889bf.webp" alt=""><div><b>Desafiá tus creencias</b><span class="obj"><i>«Siempre vuelvo a los mismos pensamientos»:</i> para cortar el círculo.</span></div><span class="val inc">✓ incluido</span></div>
-        <div class="item rv"><img src="assets/1793393781420_b1-480-f784a9f3.webp" alt=""><div><b>LIA, tu compañera de escritura</b><span class="obj"><i>«No sé qué escribir»:</i> te hace la pregunta justa.</span></div><span class="val inc">✓ incluido</span></div>
+        <div class="item rv"><img class="tp" src="img/t-07.webp" alt="" loading="lazy"><div><b>Sacá todo de tu cabeza</b><span class="obj"><i>«Tengo mil cosas a la vez»:</i> páginas para vaciar el ruido.</span></div><span class="val inc">✓ incluido</span></div>
+        <div class="item rv"><img class="tp" src="img/t-06.webp" alt="" loading="lazy"><div><b>Poné en palabras lo que sentís</b><span class="obj"><i>«No sé qué me pasa»:</i> para nombrar la emoción y que pese menos.</span></div><span class="val inc">✓ incluido</span></div>
+        <div class="item rv"><img class="tp" src="img/t-05.webp" alt="" loading="lazy"><div><b>Desafiá tus creencias</b><span class="obj"><i>«Siempre vuelvo a los mismos pensamientos»:</i> para cortar el círculo.</span></div><span class="val inc">✓ incluido</span></div>
+        <div class="item rv"><span class="ph">💬</span><div><b>LIA, tu compañera de escritura</b><span class="obj"><i>«No sé qué escribir»:</i> te hace la pregunta justa.</span></div><span class="val inc">✓ incluido</span></div>
       </div>
     </div>
 
     <div class="tier">
       <h3><small>Regalo</small> Para volver a vos</h3>
       <div class="items">
-        <div class="item rv"><img src="assets/1793393792225_b4-480-1d192b4c.webp" alt=""><div><b>Apagá un ratito el ruido</b><span class="obj">Páginas para colorear cuando no querés ni pensar.</span></div><span class="val inc">✓ incluido</span></div>
-        <div class="item rv"><img src="assets/1793393803436_b7-480-d408e4c7.webp" alt=""><div><b>Journal creativo de escritura</b><span class="obj">Para jugar con las palabras sin presión.</span></div><span class="val inc">✓ incluido</span></div>
-        <div class="item rv"><img src="assets/1793393769797_reto-identidad-e96287cd.webp" alt=""><div><b>Reto «La mujer que ya sos»</b><span class="obj">7 días en audios para volver a confiar en vos.</span></div><span class="val inc">✓ incluido</span></div>
-        <div class="item rv"><img src="assets/1793393799656_b6-480-6d51d774.webp" alt=""><div><b>Calendario y planificador 2027</b><span class="obj">Para empezar el año con la cabeza ordenada.</span></div><span class="val inc">✓ incluido</span></div>
-        <div class="item rv"><img src="assets/1793393807175_b8-480-7b132c74.webp" alt=""><div><b>Biblioteca para seguir creciendo</b><span class="obj">Más de 10 libros de desarrollo personal.</span></div><span class="val inc">✓ incluido</span></div>
+        <div class="item rv"><img class="tp" src="img/p-gratitud-04.webp" alt="" loading="lazy"><div><b>Apagá un ratito el ruido</b><span class="obj">Páginas para colorear cuando no querés ni pensar.</span></div><span class="val inc">✓ incluido</span></div>
+        <div class="item rv"><img class="tp" src="img/t-03.webp" alt="" loading="lazy"><div><b>Journal creativo de escritura</b><span class="obj">Para jugar con las palabras sin presión.</span></div><span class="val inc">✓ incluido</span></div>
+        <div class="item rv"><img class="tp" src="img/reto.webp" alt="" loading="lazy"><div><b>Reto «La mujer que ya sos»</b><span class="obj">7 días en audios para volver a confiar en vos.</span></div><span class="val inc">✓ incluido</span></div>
+        <div class="item rv"><img class="tp" src="img/t-11.webp" alt="" loading="lazy"><div><b>Planificador 2027</b><span class="obj">Para empezar el año con la cabeza ordenada.</span></div><span class="val inc">✓ incluido</span></div>
+        
       </div>
     </div>
 
+    </details>
     <div class="total rv">
-      <span class="bfl">OFERTA ESPECIAL</span>
-      <span class="now">−65 %</span>
-      <span class="pz" data-pz hidden><s data-was></s><b data-pnow></b><i>pago único, sin mensualidades</i></span>
-      <span class="cmp">Todo esto con el 65 % de descuento. <span data-pznote>El precio final lo ves en tu moneda al pagar,</span> con tarjeta, PayPal o medios locales. Pago único, para siempre.</span>
-      <div class="cd2" data-cd><div><b data-d>0</b><small>días</small></div><div><b data-h>00</b><small>horas</small></div><div><b data-m>00</b><small>min</small></div><div><b data-s>00</b><small>seg</small></div></div>
+      <span class="bfl nav26" hidden>🎄 ESPECIAL DE NAVIDAD</span><h3 class="tt">Journal, regalos y app</h3>
+      <span class="pz" data-pz hidden><b data-pnow></b><i>pago único, sin mensualidades</i></span>
+      <span class="cmp"><span data-pznote>El precio final lo ves en tu moneda al pagar,</span> con tarjeta, PayPal o medios locales. Pago único, para siempre.</span>
       <a class="btn" href="https://compra.romimanfiesta.com/o/journal" data-buy="cta">Sí, quiero mi journal ✦<small>Empiezo esta noche</small></a>
       <span class="pay">🔒 Pago seguro · llega a tu mail al instante</span>
     </div>
@@ -668,28 +849,6 @@ const clarityTags = null;
 <!-- ============ PROOF ============ -->
 <section class="dawn2">
   <div class="w">
-    <div class="center stack-y">
-      <span class="kick">Mensajes reales</span>
-      <h2 style="color:var(--dawn-ink)">Lo que nos escriben <em>después de las primeras noches</em></h2>
-      <p class="lead">Más de 2.500 mujeres ya lo descargaron.</p>
-    </div>
-    <div class="tgal" id="tgal">
-      <img src="assets/1793393818454_testimonio-14-333ab744.webp" alt="Testimonio real" loading="lazy">
-      <img src="assets/1793393823460_testimonio-1-63220b41.webp" alt="Testimonio real" loading="lazy">
-      <img src="assets/1793393836154_testimonio-19-6af8d246.webp" alt="Testimonio real" loading="lazy">
-      <img src="assets/1793393840745_testimonio-2-e83b2516.webp" alt="Testimonio real" loading="lazy">
-      <img src="assets/1793393844262_testimonio-15-de4e5c81.webp" alt="Testimonio real" loading="lazy">
-      <img src="assets/1793393847836_testimonio-3-f6390ae0.webp" alt="Testimonio real" loading="lazy">
-      <img class="more" src="assets/1793393851604_testimonio-20-7271620c.webp" alt="Testimonio real" loading="lazy">
-      <img class="more" src="assets/1793393854879_testimonio-4-400bea86.webp" alt="Testimonio real" loading="lazy">
-      <img class="more" src="assets/1793393858262_testimonio-16-39435f1e.webp" alt="Testimonio real" loading="lazy">
-      <img class="more" src="assets/1793393861416_testimonio-5-5040b41b.webp" alt="Testimonio real" loading="lazy">
-      <img class="more" src="assets/1793393865896_testimonio-21-ee0de3eb.webp" alt="Testimonio real" loading="lazy">
-      <img class="more" src="assets/1793393869171_testimonio-6-833071a1.webp" alt="Testimonio real" loading="lazy">
-    </div>
-    <div class="center"><button class="seeall" type="button" id="seeall">Ver más mensajes</button></div>
-
-
     <div class="fit">
       <div class="rv"><h3>✓ Es para vos si…</h3><ul><li>Vivís a mil y querés aprender a bajar</li><li>La cabeza no te deja dormir</li><li>Querés algo concreto, no teoría</li><li>Tenés 5 a 10 minutos por día</li><li>Vas a terapia y querés algo para entre sesiones</li></ul></div>
       <div class="rv"><h3>✕ No es para vos si…</h3><ul><li>Buscás una solución mágica de un día</li><li>No pensás darte ni 5 minutos</li><li>Estás atravesando una crisis: en ese caso, primero pedí ayuda profesional. Esto acompaña, no reemplaza.</li></ul></div>
@@ -717,15 +876,17 @@ const clarityTags = null;
 
 <!-- ============ FINAL ============ -->
 <section class="final">
-  <div class="w narrow center">
+  <div class="w center">
+    <div class="abanico" aria-hidden="true"><img src="img/n-06-0.webp" alt="" loading="lazy"><img src="img/n-24-3.webp" alt="" loading="lazy"><img src="img/t-01.webp" alt="" loading="lazy"><img src="img/t-12.webp" alt="" loading="lazy"><span><img src="img/rec-celu.webp" alt="" loading="lazy"></span></div>
     <span class="kick">Esta noche puede ser distinta</span>
-    <h2 style="margin-top:12px">Tenés <em>dos caminos</em></h2>
-    <div class="paths" style="text-align:left">
-      <div class="a"><h3>Seguir igual</h3><p>Apagar la luz, mirar el techo, repasar todo otra vez. Esperar a que «se pase solo».</p></div>
-      <div class="b"><h3>Empezar esta noche</h3><p>5 minutos de descarga, 3 respiraciones y a dormir. Mañana, la noche 2. En 21 noches, otra forma de terminar el día.</p></div>
-    </div>
-    <a class="btn" href="https://compra.romimanfiesta.com/o/journal" data-buy="cta">Quiero bajar las revoluciones ✦<small>−65 % · oferta especial</small></a>
-    <div class="under"><span>🔒 Pago único</span><span>⚡ Acceso inmediato</span></div>
+    <h2>Cinco minutos para vos. <em>Y a dormir más liviana.</em></h2>
+    <p class="lead">Sin hacerlo perfecto y sin esperar a enero. Abrís una hoja, escribís lo que te pesa y respirás.</p>
+    <ol class="pasos"><li><b>Hacés un solo pago</b><span>Sin cuotas mensuales ni renovaciones.</span></li><li><b>Te llega a tu mail</b><span>Al instante, con el acceso a tu app.</span></li><li><b>Hacés tu primera hoja</b><span>Esta misma noche, en el celu o impresa.</span></li></ol>
+    <p class="pzc" hidden><b></b><small>Journal, libros, regalos y app</small></p>
+    <a class="btn" href="https://compra.romimanfiesta.com/o/journal" data-buy="cta">Quiero empezar esta noche ✦</a>
+    <div class="under"><span>🔒 Pago único y seguro</span><span>⚡ Acceso inmediato</span><span>🤍 Más de 2.500 mujeres ya lo tienen</span></div>
+  </div>
+  <div class="w narrow center">
     <div class="social">
       <p class="center" style="font-family:var(--disp);font-size:22px;margin:0 0 4px">Nos seguimos viendo por acá</p>
       <a class="wa" href="https://chat.whatsapp.com/EAKelI1qN16JRe0HTi0wvv" target="_blank" rel="noopener"><span>💬</span><div>Sumate a la comunidad gratuita de WhatsApp<small>Recursos, recordatorios y compañía</small></div></a>
@@ -737,9 +898,9 @@ const clarityTags = null;
   </div>
 </section>
 
-<div class="proofpop" id="proofpop" aria-live="polite"><img src="assets/1793393618463_hero-640-fca47a06.webp" alt=""><div><b id="ppname"></b><span id="ppwhen"></span></div></div>
+<div class="cartel" id="cartel" aria-hidden="true"><img src="img/t-01.webp" alt=""><div><b></b><span></span></div></div>
 <div class="stick" id="stick">
-  <div class="info"><b>−65 %</b><small data-cdtext>Oferta especial</small></div>
+  <div class="info"><b>Tu journal</b><small>+ regalos + app</small></div>
   <a class="btn" href="https://compra.romimanfiesta.com/o/journal" data-buy="cta">Lo quiero ✦</a>
 </div>
 
@@ -817,17 +978,6 @@ document.documentElement.classList.add('js');
   });
 
 
-  /* cartel de compras recientes — DEMO SOLO PARA VER CÓMO QUEDA: antes de publicar se conecta a compras reales */
-  var PP = [['María','Argentina'],['Lucía','México'],['Valentina','Colombia'],['Camila','Chile'],['Sofía','Uruguay'],['Daniela','Perú'],['Florencia','Argentina'],['Andrea','España'],['Paula','Ecuador'],['Gabriela','Costa Rica']];
-  var pk = 0, pop = document.getElementById('proofpop');
-  function showPop(){
-    var x = PP[pk++ % PP.length], m = 2 + Math.floor(Math.random()*20);
-    document.getElementById('ppname').textContent = x[0] + ' de ' + x[1] + ' acaba de acceder al kit';
-    document.getElementById('ppwhen').innerHTML = '<i>✓</i> hace ' + m + ' minutos';
-    pop.classList.add('show'); setTimeout(function(){ pop.classList.remove('show'); }, 5000);
-  }
-  /* apagado hasta conectarlo a ventas reales */
-
   /* figura del sistema nervioso: alterna sola entre alerta y calma; se puede tocar */
   var nf = document.getElementById('nsfig');
   if (nf) {
@@ -863,9 +1013,7 @@ document.documentElement.classList.add('js');
   }, {passive:true});
 
   /* ver más testimonios */
-  document.getElementById('seeall').addEventListener('click', function(){
-    document.getElementById('tgal').classList.add('open'); this.hidden = true;
-  });
+  
 
   /* respiración de prueba: 4 inhalar / 6 exhalar x3 */
   var orb = document.getElementById('orb'), word = document.getElementById('bword'), cnt = document.getElementById('bcount'), btn = document.getElementById('bstart'), res = document.getElementById('bres');
@@ -928,16 +1076,50 @@ document.documentElement.classList.add('js');
   function show(rate){
     var n=usd*rate, was=n/0.35, dec=(cur==="USD"||cur==="EUR"||cur==="PEN"||cur==="BOB"||cur==="GTQ")?2:0;
     function f(v){var loc=(cur==="MXN"||cur==="USD"||cur==="GTQ"||cur==="DOP"||cur==="PEN")?"es-MX":"es-AR";var x;try{x=new Intl.NumberFormat(loc,{minimumFractionDigits:dec,maximumFractionDigits:dec}).format(v);}catch(e){x=String(Math.round(v));}return cur==="EUR"?x+" €":(cur==="USD"?"US$ "+x:"$ "+x+" "+cur);}
-    box.querySelector("[data-was]").textContent="Antes "+(cur==="USD"?"":"≈ ")+f(was);
-    box.querySelector("[data-pnow]").textContent="Hoy "+(cur==="USD"?"":"≈ ")+f(n);
+    
+    box.querySelector("[data-pnow]").textContent=(cur==="USD"?"":"≈ ")+f(n);
     var note=document.querySelector("[data-pznote]"); if(note&&cur!=="USD") note.textContent="El monto exacto en tu moneda lo ves al pagar (cambia un poco con el cambio del día),";
     box.hidden=false;
   }
   /* Hotmart cobra con su propio cambio (visto en ventas reales del 25–30/11): se usa ese, no el del mercado */
   if(cur==="USD"||hot){show(cur==="USD"?1:(FB[cur]||1));return;}
-  var done=false; setTimeout(function(){if(!done){done=true;show(FB[cur]||1);}},2500);
+  var done=false; setTimeout(function(){if(!done){done=true;show(FB[cur]||1);}},700);
   try{fetch("https://open.er-api.com/v6/latest/USD").then(function(r){return r.json()}).then(function(d){if(done)return;var r=d&&d.rates&&d.rates[cur];done=true;show(r||FB[cur]||1);}).catch(function(){if(!done){done=true;show(FB[cur]||1);}});}catch(e){if(!done){done=true;show(FB[cur]||1);}}
 })();
+</script>
+<script>
+{
+const $=i=>document.getElementById(i);
+const E=[['No paro de pensar','vaciar-02','Vaciás todo en la hoja, sin ordenar nada.'],['Cargo con todo','journal-16','Ponés cada cosa en la mochila y elegís qué sacar.'],['No sé qué siento','emociones-04','Buscás la palabra justa en la rueda.'],['Me hablo mal','journal-18','Escribís lo que te decís y lo mirás de afuera.'],['Quiero aflojar un rato','gratitud-04','Recordás algo lindo de hoy y lo pintás.'],['Quiero conocerme','journal-04','Completás quién sos hoy, sin juzgarte.']];
+$('chs').innerHTML=E.map(e=>`<button type="button">${e[0]}</button>`).join('');
+const B=[...$('chs').children],m=$('himg');
+const ver=i=>{B.forEach((b,j)=>b.setAttribute('aria-pressed',i===j));m.src=`img/p-${E[i][1]}.webp`;m.alt='Hoja para «'+E[i][0]+'»';$('htxt').textContent=E[i][2];m.classList.remove('ent');void m.offsetWidth;m.classList.add('ent')};
+B.forEach((b,i)=>b.onclick=()=>{ver(i);if(innerWidth<821)$('hoja').scrollIntoView({behavior:'smooth',block:'center'})});ver(0);
+for(const f of document.querySelectorAll('.fila'))f.addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();f.scrollBy({left:d*280,behavior:'smooth'})}});
+}
+</script>
+<script>
+{
+/* Navidad: se apaga solo después del 6 de enero de 2027 */
+const nav=Date.now()<Date.UTC(2027,0,7,3);if(nav)document.querySelectorAll('.nav26').forEach(e=>e.hidden=false);
+/* recorrido de la app */
+const D={celu:[2.63, 1.97, 3.47, 2.23, 4.43, 2.43, 1.8, 2, 6.3, 2.2],compu:[2.5, 1.97, 3.5, 2.23, 4.4, 2.7, 1.8, 2, 4.9, 2.05]},T=["Entrás con tu mail y elegís qué tenés ganas de hacer.", "Todos tus cuadernos, para escribir desde el celu.", "Cada página trae su dibujo, su explicación y sus preguntas.", "Decís cómo llegás y cuánto tiempo tenés. Te arma el recorrido.", "Barajás, tocás una carta y te da una frase y una pregunta para escribir.", "Láminas para colorear con el dedo cuando no querés ni pensar.", "Mirás cómo está cada parte de tu vida y cuál te pide cuidado.", "Lo que elegiste hacer, día por día, para empezar 2027.", "Respiraciones guiadas y sonidos para que el cuerpo afloje.", "Un audio y una página cortita por día."],v=document.getElementById('vapp'),d=v.parentNode,pl=document.getElementById('vplay'),x=document.getElementById('rtxt'),B=[...document.querySelectorAll('#rch button')],S=[...document.querySelectorAll('.sw button')];
+let m='celu',n=-1,quiso=!matchMedia('(prefers-reduced-motion: reduce)').matches;
+const ini=i=>D[m].slice(0,i).reduce((a,b)=>a+b,0)+.05,pinta=i=>{if(i===n)return;n=i;x.textContent=T[i];B.forEach((b,j)=>b.setAttribute('aria-pressed',i===j))};
+const va=()=>v.play().catch(()=>{}),bot=()=>pl.classList.toggle('p',v.paused);v.onplay=v.onpause=bot;
+v.ontimeupdate=()=>{let i=0,s=0;for(;i<T.length-1&&v.currentTime>=(s+=D[m][i]);)i++;pinta(i)};
+const salta=i=>{pinta(i);quiso=true;const f=()=>{v.currentTime=ini(i);va()};v.readyState?f():(v.addEventListener('loadedmetadata',f,{once:true}),v.load())};
+B.forEach((b,i)=>b.onclick=()=>{salta(i);if(innerWidth<900)document.querySelector('.recv').scrollIntoView({behavior:'smooth',block:'start'})});
+S.forEach(b=>b.onclick=()=>{const i=Math.max(n,0);m=b.dataset.d;S.forEach(o=>o.setAttribute('aria-pressed',o===b));d.className='disp '+m;v.poster='img/rec-'+m+'.webp';v.src='img/rapido-'+m+'.mp4';v.load();n=-1;salta(i)});
+pl.onclick=()=>{quiso=v.paused;quiso?va():v.pause()};pinta(0);bot();
+new IntersectionObserver(e=>e[0].isIntersecting?quiso&&va():v.pause(),{threshold:.3}).observe(d);
+/* el precio de la oferta, repetido en la caja de regalo */
+const pn=document.querySelector('[data-pnow]'),pc=document.querySelectorAll('.pzc'),cp=()=>{if(pn.textContent)pc.forEach(e=>{e.firstChild.textContent=pn.textContent;e.hidden=false})};new MutationObserver(cp).observe(pn,{childList:true});cp();
+/* compras reales: tienda JE ESPAÑOL en Impultienda, leídas el 22/12/2026, hora de Uruguay. Sin nombres ni datos de nadie. */
+const R=[['Alguien se llevó su Journal','Lunes 21 de diciembre, 21:35'],['7 compras en un solo día','Lunes 21 de diciembre'],['Alguien se llevó su Journal','Lunes 21 de diciembre, 14:32'],['25 compras en 30 días','Del 23 de noviembre al 22 de diciembre'],['Alguien se llevó su Journal','Domingo 20 de diciembre, 19:56']],k=document.getElementById('cartel');let r=0;
+const sale=()=>{const [a,b]=R[r++%R.length];k.querySelector('b').textContent=a;k.querySelector('span').textContent=b;k.classList.add('ve');setTimeout(()=>k.classList.remove('ve'),6000)};
+if(nav){setTimeout(sale,9000);setInterval(sale,26000)}
+}
 </script>
 </body>
 </html>
