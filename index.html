@@ -369,7 +369,7 @@ const dice=b=>{tb.forEach(o=>o.setAttribute('aria-pressed',o===b));const n=docum
 tb.forEach(b=>b.onclick=()=>dice(b));dice(tb[0]);
 /* barra de compra: aparece al pasar la portada y se esconde en la oferta y en el final */
 const st=document.getElementById('stick'),he=document.querySelector('.hero'),ta=[document.getElementById('oferta'),document.querySelector('.final')];
-const barra=()=>{const en=ta.some(e=>{const r=e.getBoundingClientRect();return r.top<innerHeight*.8&&r.bottom>120});st.classList.toggle('show',he.getBoundingClientRect().bottom<0&&!en);document.body.classList.toggle('enoferta',en)};
+const barra=()=>{const en=ta.some(e=>{const r=e.getBoundingClientRect();return r.top<innerHeight*.8&&r.bottom>120});const paso=he.getBoundingClientRect().bottom<0;st.classList.toggle('show',paso&&!en);document.body.classList.toggle('enoferta',en||!paso)};
 addEventListener('scroll',barra,{passive:true});barra();
 }
 </script>
